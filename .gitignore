@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Caches & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuration / Environment (contains passwords & credentials)
+.env
+.env.*
+
+# Scraper Authentication Files (contains cookies & passwords)
+auth.json
+auth_*.json
+
+# Scraped Data & Logs
+*.csv
+*.log
+*.txt
+*.html
+
+# IDE Settings
+.vscode/
+.idea/
